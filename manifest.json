@@ -1,0 +1,118 @@
+{
+    "apps":  [
+                 {
+                     "id":  "typingtray",
+                     "name":  "Typing Tray",
+                     "version":  "0.11.1",
+                     "url":  "https://github.com/TroHanTr05/TrayTools-Releases/releases/download/typingtray-v0.11.1/typingtray.zip",
+                     "size":  1630410658,
+                     "exe":  "app\\Typing Tray.exe",
+                     "group":  "tools",
+                     "kind":  "app",
+                     "about":  "Offline spelling, punctuation and grammar checking in every app, with dictation and read-aloud.",
+                     "keep":  [
+                                  "app\\settings.json"
+                              ]
+                 },
+                 {
+                     "id":  "meshview",
+                     "name":  "MeshView",
+                     "version":  "0.3.0",
+                     "url":  "https://github.com/TroHanTr05/TrayTools-Releases/releases/download/meshview-v0.3.0/meshview.zip",
+                     "size":  53871133,
+                     "exe":  "app\\MeshView.exe",
+                     "group":  "tools",
+                     "kind":  "app",
+                     "about":  "A small, fast 3D viewer and touch-up tool for OBJ, STL, PLY, GLB/glTF and FBX.",
+                     "keep":  [
+                                  "app\\settings.json",
+                                  "app\\hotkeys2.json"
+                              ]
+                 },
+                 {
+                     "id":  "transition",
+                     "name":  "Transition",
+                     "version":  "1.3.0",
+                     "url":  "https://github.com/TroHanTr05/TrayTools-Releases/releases/download/transition-v1.3.0/transition.zip",
+                     "size":  146430794,
+                     "exe":  "app\\Transition.exe",
+                     "group":  "tools",
+                     "kind":  "app",
+                     "about":  "Converts and compresses pictures, video, sound, documents, tables and 3D models, offline, with Forum Standard presets.",
+                     "keep":  [
+                                  "app\\presets.ini"
+                              ]
+                 },
+                 {
+                     "id":  "transview",
+                     "name":  "TransView",
+                     "version":  "0.4.0",
+                     "url":  "https://github.com/TroHanTr05/TrayTools-Releases/releases/download/transview-v0.4.0/transview.zip",
+                     "size":  1855999746,
+                     "exe":  "app\\TransView.exe",
+                     "group":  "tools",
+                     "kind":  "app",
+                     "about":  "Translates the text on your screen in place, fully offline.",
+                     "keep":  [
+                                  "app\\MyLanguage.txt",
+                                  "app\\UseGPU.txt"
+                              ]
+                 },
+                 {
+                     "id":  "swatch",
+                     "name":  "Swatch",
+                     "version":  "1.0.1",
+                     "url":  "https://github.com/TroHanTr05/TrayTools-Releases/releases/download/swatch-v1.0.1/swatch.zip",
+                     "size":  47902811,
+                     "exe":  "app\\Swatch.exe",
+                     "group":  "tools",
+                     "kind":  "app",
+                     "about":  "A color picker, viewer and compare tool, with your own saved palettes.",
+                     "keep":  [
+                                  "app\\swatch.json"
+                              ]
+                 },
+                 {
+                     "id":  "pixelthumb",
+                     "name":  "PixelThumb",
+                     "version":  "2.0.0",
+                     "url":  "https://github.com/TroHanTr05/TrayTools-Releases/releases/download/pixelthumb-v2.0.0/pixelthumb.zip",
+                     "size":  703189,
+                     "exe":  "",
+                     "group":  "tools",
+                     "kind":  "pixelthumb",
+                     "about":  "Explorer thumbnails for EXR, HDR, .blend, 3D models, PSD and TGA, plus pixel-sharp small images.",
+                     "keep":  [
+
+                              ]
+                 },
+                 {
+                     "id":  "messagesplus",
+                     "name":  "Messages+",
+                     "version":  "1.19.1",
+                     "url":  "https://github.com/TroHanTr05/TrayTools-Releases/releases/download/messagesplus-v1.19.1/messagesplus.zip",
+                     "size":  559889,
+                     "exe":  "",
+                     "group":  "other",
+                     "kind":  "extension",
+                     "about":  "A Chrome extension that restyles and extends Google Messages for web.",
+                     "keep":  [
+
+                              ]
+                 },
+                 {
+                     "id":  "launcher",
+                     "name":  "Forum Launcher",
+                     "version":  "1.1.0",
+                     "url":  "https://github.com/TroHanTr05/TrayTools-Releases/releases/download/launcher-v1.1.0/ForumLauncher.exe",
+                     "size":  49190234,
+                     "exe":  "Forum Launcher.exe",
+                     "group":  "launcher",
+                     "kind":  "launcher",
+                     "about":  "Installs, updates and opens every Trajan\u0027s Forum tool.",
+                     "keep":  [
+
+                              ]
+                 }
+             ]
+}
