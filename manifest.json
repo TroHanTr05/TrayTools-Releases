@@ -17,9 +17,9 @@
                  {
                      "id":  "meshview",
                      "name":  "MeshView",
-                     "version":  "1.0.0",
-                     "url":  "https://github.com/TroHanTr05/TrayTools-Releases/releases/download/meshview-v1.0.0/meshview.zip",
-                     "size":  53871316,
+                     "version":  "1.1.0",
+                     "url":  "https://github.com/TroHanTr05/TrayTools-Releases/releases/download/meshview-v1.1.0/meshview.zip",
+                     "size":  53871257,
                      "exe":  "app\\MeshView.exe",
                      "group":  "tools",
                      "kind":  "app",
