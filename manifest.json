@@ -103,8 +103,8 @@
                  {
                      "id":  "launcher",
                      "name":  "Forum Finder",
-                     "version":  "1.1.0",
-                     "url":  "https://github.com/TroHanTr05/TrayTools-Releases/releases/download/launcher-v1.1.0/ForumFinder.exe",
+                     "version":  "1.2.0",
+                     "url":  "https://github.com/TroHanTr05/TrayTools-Releases/releases/download/launcher-v1.2.0/ForumFinder.exe",
                      "size":  49231191,
                      "exe":  "Forum Launcher.exe",
                      "group":  "launcher",
