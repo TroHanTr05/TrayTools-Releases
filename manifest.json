@@ -1,17 +1,17 @@
 {
     "apps":  [
                  {
-                     "id":  "typingtray",
-                     "name":  "TypingTray",
-                     "version":  "1.2.0",
-                     "url":  "https://github.com/TroHanTr05/TrayTools-Releases/releases/download/typingtray-v1.2.0/typingtray.zip",
-                     "size":  1630573894,
-                     "exe":  "app\\TypingTray.exe",
-                     "group":  "tools",
-                     "kind":  "app",
-                     "about":  "Offline spelling, punctuation and grammar checking in every app, with dictation and read-aloud.",
+                     "id":  "launcher",
+                     "name":  "Forum Finder",
+                     "version":  "1.3.0",
+                     "url":  "https://github.com/TroHanTr05/TrayTools-Releases/releases/download/launcher-v1.3.0/ForumFinder.exe",
+                     "size":  49258925,
+                     "exe":  "Forum Launcher.exe",
+                     "group":  "launcher",
+                     "kind":  "launcher",
+                     "about":  "Installs, updates and opens every Trajan\u0027s Forum tool.",
                      "keep":  [
-                                  "app\\settings.json"
+
                               ]
                  },
                  {
@@ -27,6 +27,62 @@
                      "keep":  [
                                   "app\\settings.json",
                                   "app\\hotkeys2.json"
+                              ]
+                 },
+                 {
+                     "id":  "messagesplus",
+                     "name":  "Messages+",
+                     "version":  "1.19.0",
+                     "url":  "https://github.com/TroHanTr05/TrayTools-Releases/releases/download/messagesplus-v1.19.0/messagesplus.zip",
+                     "size":  643433,
+                     "exe":  "",
+                     "group":  "addons",
+                     "kind":  "extension",
+                     "about":  "A Chrome extension that restyles and extends Google Messages for web.",
+                     "keep":  [
+
+                              ]
+                 },
+                 {
+                     "id":  "notebook",
+                     "name":  "NoteBook",
+                     "version":  "1.1.0",
+                     "url":  "https://github.com/TroHanTr05/TrayTools-Releases/releases/download/notebook-v1.1.0/notebook.zip",
+                     "size":  48135476,
+                     "exe":  "app\\NoteBook.exe",
+                     "group":  "apps",
+                     "kind":  "app",
+                     "about":  "A better Notepad for txt, md, docx and pdf, with script and book presets and desktop sticky notes.",
+                     "keep":  [
+
+                              ]
+                 },
+                 {
+                     "id":  "pixelthumb",
+                     "name":  "PixelThumb",
+                     "version":  "1.0.0",
+                     "url":  "https://github.com/TroHanTr05/TrayTools-Releases/releases/download/pixelthumb-v1.0.0/pixelthumb.zip",
+                     "size":  703464,
+                     "exe":  "",
+                     "group":  "addons",
+                     "kind":  "pixelthumb",
+                     "about":  "Explorer thumbnails for EXR, HDR, .blend, 3D models, PSD and TGA, plus pixel-sharp small images.",
+                     "keep":  [
+
+                              ]
+                 },
+                 {
+                     "id":  "swatch",
+                     "name":  "Swatch",
+                     "version":  "1.1.0",
+                     "url":  "https://github.com/TroHanTr05/TrayTools-Releases/releases/download/swatch-v1.1.0/swatch.zip",
+                     "size":  48036909,
+                     "exe":  "app\\Swatch.exe",
+                     "group":  "apps",
+                     "kind":  "app",
+                     "about":  "A color picker, viewer and compare tool, with your own saved palettes.",
+                     "keep":  [
+                                  "app\\swatch.json"
                               ]
                  },
                  {
@@ -59,73 +115,17 @@
                               ]
                  },
                  {
-                     "id":  "notebook",
-                     "name":  "NoteBook",
-                     "version":  "1.1.0",
-                     "url":  "https://github.com/TroHanTr05/TrayTools-Releases/releases/download/notebook-v1.1.0/notebook.zip",
-                     "size":  48135476,
-                     "exe":  "app\\NoteBook.exe",
-                     "group":  "apps",
+                     "id":  "typingtray",
+                     "name":  "TypingTray",
+                     "version":  "1.2.0",
+                     "url":  "https://github.com/TroHanTr05/TrayTools-Releases/releases/download/typingtray-v1.2.0/typingtray.zip",
+                     "size":  1630573894,
+                     "exe":  "app\\TypingTray.exe",
+                     "group":  "tools",
                      "kind":  "app",
-                     "about":  "A better Notepad for txt, md, docx and pdf, with script and book presets and desktop sticky notes.",
+                     "about":  "Offline spelling, punctuation and grammar checking in every app, with dictation and read-aloud.",
                      "keep":  [
-
-                              ]
-                 },
-                 {
-                     "id":  "swatch",
-                     "name":  "Swatch",
-                     "version":  "1.1.0",
-                     "url":  "https://github.com/TroHanTr05/TrayTools-Releases/releases/download/swatch-v1.1.0/swatch.zip",
-                     "size":  48036909,
-                     "exe":  "app\\Swatch.exe",
-                     "group":  "apps",
-                     "kind":  "app",
-                     "about":  "A color picker, viewer and compare tool, with your own saved palettes.",
-                     "keep":  [
-                                  "app\\swatch.json"
-                              ]
-                 },
-                 {
-                     "id":  "pixelthumb",
-                     "name":  "PixelThumb",
-                     "version":  "1.0.0",
-                     "url":  "https://github.com/TroHanTr05/TrayTools-Releases/releases/download/pixelthumb-v1.0.0/pixelthumb.zip",
-                     "size":  703464,
-                     "exe":  "",
-                     "group":  "addons",
-                     "kind":  "pixelthumb",
-                     "about":  "Explorer thumbnails for EXR, HDR, .blend, 3D models, PSD and TGA, plus pixel-sharp small images.",
-                     "keep":  [
-
-                              ]
-                 },
-                 {
-                     "id":  "messagesplus",
-                     "name":  "Messages+",
-                     "version":  "1.0.0",
-                     "url":  "https://github.com/TroHanTr05/TrayTools-Releases/releases/download/messagesplus-v1.0.0/messagesplus.zip",
-                     "size":  656522,
-                     "exe":  "",
-                     "group":  "addons",
-                     "kind":  "extension",
-                     "about":  "A Chrome extension that restyles and extends Google Messages for web.",
-                     "keep":  [
-
-                              ]
-                 },
-                 {
-                     "id":  "launcher",
-                     "name":  "Forum Finder",
-                     "version":  "1.3.0",
-                     "url":  "https://github.com/TroHanTr05/TrayTools-Releases/releases/download/launcher-v1.3.0/ForumFinder.exe",
-                     "size":  49258925,
-                     "exe":  "Forum Launcher.exe",
-                     "group":  "launcher",
-                     "kind":  "launcher",
-                     "about":  "Installs, updates and opens every Trajan\u0027s Forum tool.",
-                     "keep":  [
-
+                                  "app\\settings.json"
                               ]
                  }
              ]
