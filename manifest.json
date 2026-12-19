@@ -5,7 +5,7 @@
                      "name":  "Forum Finder",
                      "version":  "1.3.0",
                      "url":  "https://github.com/TroHanTr05/TrayTools-Releases/releases/download/launcher-v1.3.0/ForumFinder.exe",
-                     "size":  49258925,
+                     "size":  49291630,
                      "exe":  "Forum Launcher.exe",
                      "group":  "launcher",
                      "kind":  "launcher",
@@ -19,7 +19,7 @@
                      "name":  "MeshView",
                      "version":  "1.1.0",
                      "url":  "https://github.com/TroHanTr05/TrayTools-Releases/releases/download/meshview-v1.1.0/meshview.zip",
-                     "size":  53989198,
+                     "size":  54020583,
                      "exe":  "app\\MeshView.exe",
                      "group":  "apps",
                      "kind":  "app",
@@ -48,13 +48,14 @@
                      "name":  "NoteBook",
                      "version":  "1.1.0",
                      "url":  "https://github.com/TroHanTr05/TrayTools-Releases/releases/download/notebook-v1.1.0/notebook.zip",
-                     "size":  48135476,
+                     "size":  48197192,
                      "exe":  "app\\NoteBook.exe",
                      "group":  "apps",
                      "kind":  "app",
                      "about":  "A better Notepad for txt, md, docx and pdf, with script and book presets and desktop sticky notes.",
                      "keep":  [
-
+                                  "app\\documents",
+                                  "app\\settings.json"
                               ]
                  },
                  {
@@ -62,7 +63,7 @@
                      "name":  "PixelThumb",
                      "version":  "1.0.0",
                      "url":  "https://github.com/TroHanTr05/TrayTools-Releases/releases/download/pixelthumb-v1.0.0/pixelthumb.zip",
-                     "size":  703464,
+                     "size":  666637,
                      "exe":  "",
                      "group":  "addons",
                      "kind":  "pixelthumb",
@@ -76,13 +77,14 @@
                      "name":  "Swatch",
                      "version":  "1.1.0",
                      "url":  "https://github.com/TroHanTr05/TrayTools-Releases/releases/download/swatch-v1.1.0/swatch.zip",
-                     "size":  48036909,
+                     "size":  48062743,
                      "exe":  "app\\Swatch.exe",
                      "group":  "apps",
                      "kind":  "app",
                      "about":  "A color picker, viewer and compare tool, with your own saved palettes.",
                      "keep":  [
-                                  "app\\swatch.json"
+                                  "app\\swatch.json",
+                                  "app\\settings.json"
                               ]
                  },
                  {
@@ -90,13 +92,15 @@
                      "name":  "Transition",
                      "version":  "1.1.0",
                      "url":  "https://github.com/TroHanTr05/TrayTools-Releases/releases/download/transition-v1.1.0/transition.zip",
-                     "size":  146556498,
+                     "size":  146591112,
                      "exe":  "app\\Transition.exe",
                      "group":  "apps",
                      "kind":  "app",
                      "about":  "Converts and compresses pictures, video, sound, documents, tables and 3D models, offline, with Forum Standard presets.",
                      "keep":  [
-                                  "app\\presets.ini"
+                                  "app\\presets.ini",
+                                  "app\\settings.json",
+                                  "app\\settings.json"
                               ]
                  },
                  {
@@ -104,14 +108,17 @@
                      "name":  "TransView",
                      "version":  "1.1.0",
                      "url":  "https://github.com/TroHanTr05/TrayTools-Releases/releases/download/transview-v1.1.0/transview.zip",
-                     "size":  1856143163,
+                     "size":  1856161648,
                      "exe":  "app\\TransView.exe",
                      "group":  "tools",
                      "kind":  "app",
                      "about":  "Translates the text on your screen in place, fully offline.",
                      "keep":  [
                                   "app\\MyLanguage.txt",
-                                  "app\\UseGPU.txt"
+                                  "app\\UseGPU.txt",
+                                  "app\\settings.json",
+                                  "app\\settings.json",
+                                  "app\\Collapsed.txt"
                               ]
                  },
                  {
@@ -119,7 +126,7 @@
                      "name":  "TypingTray",
                      "version":  "1.2.0",
                      "url":  "https://github.com/TroHanTr05/TrayTools-Releases/releases/download/typingtray-v1.2.0/typingtray.zip",
-                     "size":  1630573894,
+                     "size":  1630564412,
                      "exe":  "app\\TypingTray.exe",
                      "group":  "tools",
                      "kind":  "app",
